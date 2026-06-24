@@ -1,0 +1,14 @@
+[2026-06-24T14:06:46.912+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pipeline_big_data_python.ingestion_donnees manual__2026-06-24T14:06:46.289764+00:00 [queued]>
+[2026-06-24T14:06:46.924+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pipeline_big_data_python.ingestion_donnees manual__2026-06-24T14:06:46.289764+00:00 [queued]>
+[2026-06-24T14:06:46.925+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-06-24T14:06:47.003+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): ingestion_donnees> on 2026-06-24 14:06:46.289764+00:00
+[2026-06-24T14:06:47.018+0000] {standard_task_runner.py:60} INFO - Started process 617 to run task
+[2026-06-24T14:06:47.028+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'pipeline_big_data_python', 'ingestion_donnees', 'manual__2026-06-24T14:06:46.289764+00:00', '--job-id', '34', '--raw', '--subdir', 'DAGS_FOLDER/pipeline_big_data_python.py', '--cfg-path', '/tmp/tmpw30fwtn3']
+[2026-06-24T14:06:47.033+0000] {standard_task_runner.py:88} INFO - Job 34: Subtask ingestion_donnees
+[2026-06-24T14:06:47.125+0000] {task_command.py:423} INFO - Running <TaskInstance: pipeline_big_data_python.ingestion_donnees manual__2026-06-24T14:06:46.289764+00:00 [running]> on host bc794b851a6f
+[2026-06-24T14:06:47.231+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pipeline_big_data_python' AIRFLOW_CTX_TASK_ID='ingestion_donnees' AIRFLOW_CTX_EXECUTION_DATE='2026-06-24T14:06:46.289764+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-24T14:06:46.289764+00:00'
+[2026-06-24T14:06:47.237+0000] {logging_mixin.py:188} INFO - Ingestion terminee. Fichier cree : /opt/***/data/ventes_raw.csv
+[2026-06-24T14:06:47.238+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-06-24T14:06:47.248+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=pipeline_big_data_python, task_id=ingestion_donnees, execution_date=20260624T140646, start_date=20260624T140646, end_date=20260624T140647
+[2026-06-24T14:06:47.285+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-06-24T14:06:47.315+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
